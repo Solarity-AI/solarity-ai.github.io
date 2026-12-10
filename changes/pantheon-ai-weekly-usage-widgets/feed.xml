@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/</id>
   <title>pantheon-ai-weekly-usage-widgets changes · Solarity AI</title>
-  <updated>2026-12-10T19:45:28.000Z</updated>
+  <updated>2026-12-10T20:12:07.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/"/>
   <entry>
     <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#unreleased-unreleased</id>
     <title>Not released yet</title>
-    <updated>2026-12-10T19:45:28.000Z</updated>
+    <updated>2026-12-10T20:12:07.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#unreleased"/>
-    <content type="html">&lt;p&gt;3 merged pull requests: 1 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/544&quot;&gt;9 quick wins (privacy link, release upload test, collector warnings, dead code, pill rim at 110 %)&lt;/a&gt; (#544)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/476&quot;&gt;Expire Pantheon weekly readings without a reset time&lt;/a&gt; (#476)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/498&quot;&gt;Say 1 seat and 1 point, never −0 pts&lt;/a&gt; (#498)&lt;/li&gt;&lt;/ul&gt;</content>
+    <content type="html">&lt;p&gt;4 merged pull requests: 1 features, 3 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/546&quot;&gt;Pantheon pill at the System Stats pill&amp;#39;s size with full seat names&lt;/a&gt; (#546)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/544&quot;&gt;9 quick wins (privacy link, release upload test, collector warnings, dead code, pill rim at 110 %)&lt;/a&gt; (#544)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/476&quot;&gt;Expire Pantheon weekly readings without a reset time&lt;/a&gt; (#476)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/498&quot;&gt;Say 1 seat and 1 point, never −0 pts&lt;/a&gt; (#498)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.17.0</id>

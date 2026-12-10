@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/</id>
+  <title>github-actions-monitor-widget changes · Solarity AI</title>
+  <updated>2026-12-10T02:21:57.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-10T02:21:57.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/#unreleased"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/277&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#277)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/275&quot;&gt;Publish a release when a merge bumps the version&lt;/a&gt; (#275)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.7.0</id>
+    <title>v1.7.0</title>
+    <updated>2026-12-09T05:35:27.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.7.0"/>
+    <content type="html">&lt;p&gt;5 merged pull requests: 3 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/273&quot;&gt;Release 1.7.0&lt;/a&gt; (#273)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/271&quot;&gt;Retry the Pages deploy when the artifact list lags the upload&lt;/a&gt; (#271)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/270&quot;&gt;Group runners by the first word of their name&lt;/a&gt; (#270)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/268&quot;&gt;Errors and empty lists say why and what to do next&lt;/a&gt; (#268)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/262&quot;&gt;3-column card on wide monitors, clearer stuck rows, larger verdict and pill text&lt;/a&gt; (#262)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.6.0</id>
+    <title>v1.6.0</title>
+    <updated>2026-12-08T02:53:47.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.6.0"/>
+    <content type="html">&lt;p&gt;7 merged pull requests: 4 features, 3 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/253&quot;&gt;Release 1.6.0&lt;/a&gt; (#253)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/251&quot;&gt;Website and README screenshots show the current card&lt;/a&gt; (#251)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/249&quot;&gt;The Windows hover card fills the work area, with 10% roomier text&lt;/a&gt; (#249)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/247&quot;&gt;QA quick pass, 5 cross-platform drift bugs&lt;/a&gt; (#247)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/220&quot;&gt;Brand: Solarity AI attribution&lt;/a&gt; (#220)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/218&quot;&gt;Quick wins - atomic config writes, sign-in next step, 1 log helper&lt;/a&gt; (#218)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/217&quot;&gt;Agent-ready top 10: accurate timings, quiet checks, install denies, TC rule, release skill&lt;/a&gt; (#217)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.5.0</id>
+    <title>v1.5.0</title>
+    <updated>2026-12-07T07:26:10.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.5.0"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/216&quot;&gt;Release 1.5.0&lt;/a&gt; (#216)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/214&quot;&gt;The installer retries the exe swap for up to 30 s on a busy PC&lt;/a&gt; (#214)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/210&quot;&gt;The details card opens and closes on a click only&lt;/a&gt; (#210)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.4.0</id>
+    <title>v1.4.0</title>
+    <updated>2026-12-06T05:11:30.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.4.0"/>
+    <content type="html">&lt;p&gt;9 merged pull requests: 7 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/208&quot;&gt;A daily release check installs new CI Widget releases on Windows, release 1.4.0&lt;/a&gt; (#208)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/206&quot;&gt;The CI pill sits at the strip&amp;#39;s left edge and fills the free space&lt;/a&gt; (#206)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/204&quot;&gt;A click outside the widgets closes a pinned card&lt;/a&gt; (#204)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/202&quot;&gt;A wide CI pill when the top strip has room&lt;/a&gt; (#202)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/200&quot;&gt;A screenshot no longer hides the top strip&lt;/a&gt; (#200)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/199&quot;&gt;A screenshot no longer hides the pill&lt;/a&gt; (#199)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/195&quot;&gt;Hover card exactly 80% x 80% of the screen&lt;/a&gt; (#195)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/197&quot;&gt;Strip host places every pill: WidgetStrip.cs v2&lt;/a&gt; (#197)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/193&quot;&gt;Hover card 80% of the screen wide&lt;/a&gt; (#193)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.3.0</id>
+    <title>v1.3.0</title>
+    <updated>2026-11-29T03:16:35.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.3.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 2 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/191&quot;&gt;Release CI Widget 1.3.0&lt;/a&gt; (#191)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/189&quot;&gt;Hover card verdict line, panels and 4.5:1 contrast&lt;/a&gt; (#189)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.2.0</id>
+    <title>v1.2.0</title>
+    <updated>2026-11-29T01:23:50.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.2.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 2 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/187&quot;&gt;Release CI Widget 1.2.0&lt;/a&gt; (#187)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/185&quot;&gt;Drop old repo names from WidgetStrip.cs comment&lt;/a&gt; (#185)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/183&quot;&gt;Half-screen 2-column hover card with failures, API meters and job tags&lt;/a&gt; (#183)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/181&quot;&gt;Rename README title to GitHub Actions Monitor Widget&lt;/a&gt; (#181)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.1.0</id>
+    <title>v1.1.0</title>
+    <updated>2026-11-28T23:24:22.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.1.0"/>
+    <content type="html">&lt;p&gt;12 merged pull requests: 6 features, 4 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/179&quot;&gt;Release CI Widget 1.1.0&lt;/a&gt; (#179)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/177&quot;&gt;Linux and macos jobs for the GNOME and macOS versions&lt;/a&gt; (#177)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/176&quot;&gt;GNOME top bar and macOS menu bar versions&lt;/a&gt; (#176)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/174&quot;&gt;Release workflow on version tags and Pages deploy for site/&lt;/a&gt; (#174)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/173&quot;&gt;Last 15 days chart of queue wait and job time, and a GitHub Pages site&lt;/a&gt; (#173)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/171&quot;&gt;Alerts, watchdog, every taskbar, compact pill and release packaging&lt;/a&gt; (#171)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/168&quot;&gt;Menu About, Open data folder, Uninstall, Refresh every and repo hygiene&lt;/a&gt; (#168)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/166&quot;&gt;DESIGN.md says long-running jobs keep the queued amber&lt;/a&gt; (#166)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/165&quot;&gt;README names the Solarity AI Use License&lt;/a&gt; (#165)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/163&quot;&gt;README verify timings&lt;/a&gt; (#163)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/161&quot;&gt;Agent-ready pass&lt;/a&gt; (#161)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/156&quot;&gt;3 bugs from the 2026-11-27 manual QA pass&lt;/a&gt; (#156)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.0.1</id>
+    <title>CI Widget 1.0.1</title>
+    <updated>2026-11-28T01:44:49.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.0.1"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/133&quot;&gt;Changelog for 1.0.1&lt;/a&gt; (#133)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/98&quot;&gt;14 bugs from the deep QA run&lt;/a&gt; (#98)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.0.0</id>
+    <title>CI Widget 1.0.0</title>
+    <updated>2026-11-27T23:17:02.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.0.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 2 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/4&quot;&gt;Changelog for 1.0.0&lt;/a&gt; (#4)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/2&quot;&gt;CI Widget v1 for Windows&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

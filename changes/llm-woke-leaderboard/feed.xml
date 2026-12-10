@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/llm-woke-leaderboard/</id>
+  <title>llm-woke-leaderboard changes · Solarity AI</title>
+  <updated>2026-12-07T00:00:00.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/llm-woke-leaderboard/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/llm-woke-leaderboard/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/llm-woke-leaderboard/#week-w2026-12-07</id>
+    <title>7–13 Dec 2026</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/llm-woke-leaderboard/#w2026-12-07"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 1 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/85&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#85)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/1&quot;&gt;Bump the actions group across 1 directory with 2 updates&lt;/a&gt; (#1)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/78&quot;&gt;QA coverage pass: 6 bugs fixed, score 88 → 99&lt;/a&gt; (#78)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/22&quot;&gt;Brand: Solarity AI attribution&lt;/a&gt; (#22)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/llm-woke-leaderboard/#week-w2026-11-30</id>
+    <title>30 Nov – 6 Dec 2026</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/llm-woke-leaderboard/#w2026-11-30"/>
+    <content type="html">&lt;p&gt;6 merged pull requests: 5 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/19&quot;&gt;Back link lands on the model&amp;#39;s row, arrows drawn in the page&amp;#39;s type&lt;/a&gt; (#19)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/17&quot;&gt;Sentence-case Stay woke label and guard old research reports&lt;/a&gt; (#17)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/15&quot;&gt;Quick-wins pass: readable evidence numbers, checkable calc, server survives bad URLs, sentence-case badges, 1 no-data line&lt;/a&gt; (#15)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/13&quot;&gt;Agentic pass: instructions match today&amp;#39;s code, older-version scoring, file map, env deny&lt;/a&gt; (#13)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/11&quot;&gt;UX pass: drop empty part columns, mark unscored evidence, prev/next on top, pick-a-model page&lt;/a&gt; (#11)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/9&quot;&gt;Design pass: the board fits, missing data looks missing, 1 type system&lt;/a&gt; (#9)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/llm-woke-leaderboard/#week-w2026-11-23</id>
+    <title>23–29 Nov 2026</title>
+    <updated>2026-11-23T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/llm-woke-leaderboard/#w2026-11-23"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/7&quot;&gt;Load v2 research and count labelled older versions&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/5&quot;&gt;No rank or podium for models without a score&lt;/a&gt; (#5)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/llm-woke-leaderboard/pull/3&quot;&gt;Load the 2026-11-28 Woke deep research report&lt;/a&gt; (#3)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

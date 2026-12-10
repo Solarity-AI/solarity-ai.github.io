@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/system-stats-widget/</id>
+  <title>system-stats-widget changes · Solarity AI</title>
+  <updated>2026-12-10T02:38:06.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/system-stats-widget/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/system-stats-widget/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-10T02:38:06.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/system-stats-widget/#unreleased"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/521&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#521)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/519&quot;&gt;Use the renamed Pantheon and Hephaestus repos&lt;/a&gt; (#519)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/517&quot;&gt;Publish a release when a merge bumps the version&lt;/a&gt; (#517)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.8.0</id>
+    <title>v1.8.0</title>
+    <updated>2026-12-09T05:38:42.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.8.0"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 3 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/515&quot;&gt;Release 1.8.0&lt;/a&gt; (#515)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/513&quot;&gt;Waiting, alerts, helper and empty lists say what is happening&lt;/a&gt; (#513)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/507&quot;&gt;Card chart placement, list sub-columns, row bars and no-data band&lt;/a&gt; (#507)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.7.0</id>
+    <title>v1.7.0</title>
+    <updated>2026-12-08T03:00:00.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.7.0"/>
+    <content type="html">&lt;p&gt;7 merged pull requests: 5 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/500&quot;&gt;Release 1.7.0&lt;/a&gt; (#500)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/498&quot;&gt;Website and README pictures show the current details card&lt;/a&gt; (#498)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/496&quot;&gt;The Windows details card fills the work area, with 10% roomier text&lt;/a&gt; (#496)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/494&quot;&gt;QA coverage run, Linux CPU and memory readings on odd counters&lt;/a&gt; (#494)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/481&quot;&gt;Brand: Solarity AI attribution&lt;/a&gt; (#481)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/478&quot;&gt;Top 10 quick wins: settings.ini busy-at-start fix, click-only site text, test-flag guard&lt;/a&gt; (#478)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/477&quot;&gt;Agent-ready pass: quiet verify, README count guard, release skill&lt;/a&gt; (#477)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.6.0</id>
+    <title>v1.6.0</title>
+    <updated>2026-12-07T08:23:40.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.6.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 2 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/476&quot;&gt;Release 1.6.0&lt;/a&gt; (#476)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/474&quot;&gt;The installer retries the exe swap for up to 30 s on a busy PC&lt;/a&gt; (#474)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/472&quot;&gt;The docs match the code&lt;/a&gt; (#472)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/468&quot;&gt;The details card opens and closes on a click only&lt;/a&gt; (#468)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.5.0</id>
+    <title>v1.5.0</title>
+    <updated>2026-12-06T05:02:19.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.5.0"/>
+    <content type="html">&lt;p&gt;11 merged pull requests: 6 features, 5 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/466&quot;&gt;Daily release check installs new HW Widget releases (1.5.0)&lt;/a&gt; (#466)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/464&quot;&gt;Widget strip version 4 (the CI pill fills the strip)&lt;/a&gt; (#464)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/462&quot;&gt;Put the full-screen comment back above IsFullscreen&lt;/a&gt; (#462)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/461&quot;&gt;A click outside closes the pinned card&lt;/a&gt; (#461)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/459&quot;&gt;A screenshot no longer hides the top strip&lt;/a&gt; (#459)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/458&quot;&gt;A screenshot no longer hides the pill&lt;/a&gt; (#458)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/447&quot;&gt;DESIGN.md: 4 list lines on a laptop-sized screen, 5 where there is room&lt;/a&gt; (#447)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/445&quot;&gt;Windows: let the strip&amp;#39;s host place the HW pill (strip v2)&lt;/a&gt; (#445)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/443&quot;&gt;Windows hover card: fixed 80% x 80% of the monitor&lt;/a&gt; (#443)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/441&quot;&gt;Windows hover card 80% of the screen wide&lt;/a&gt; (#441)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/439&quot;&gt;Show the CPU&amp;#39;s busy time beside Utility in the hover card&lt;/a&gt; (#439)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.4.0</id>
+    <title>v1.4.0</title>
+    <updated>2026-11-29T01:22:54.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.4.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 2 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/437&quot;&gt;Release 1.4.0 prep&lt;/a&gt; (#437)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/435&quot;&gt;Drop old repo names from WidgetStrip.cs comment&lt;/a&gt; (#435)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/433&quot;&gt;Half-screen hover card: top 5 programs, hottest sensors, connections, 4-series chart, no pink&lt;/a&gt; (#433)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/431&quot;&gt;Rename README title to System Stats Widget&lt;/a&gt; (#431)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.3.0</id>
+    <title>v1.3.0</title>
+    <updated>2026-11-28T23:22:46.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.3.0"/>
+    <content type="html">&lt;p&gt;9 merged pull requests: 7 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/429&quot;&gt;Release 1.3.0 prep&lt;/a&gt; (#429)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/427&quot;&gt;Add release, Pages and privacy CI workflows&lt;/a&gt; (#427)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/425&quot;&gt;Windows 24-hour chart, all-programs window, settings live reload, website&lt;/a&gt; (#425)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/423&quot;&gt;Windows: alerts, snooze, watchdog, every taskbar, compact pill, release zip&lt;/a&gt; (#423)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/421&quot;&gt;Menu Refresh now, data folder, Uninstall, About; changelog; privacy check&lt;/a&gt; (#421)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/419&quot;&gt;Links name the renamed Solarity-AI repos&lt;/a&gt; (#419)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/417&quot;&gt;Agent-ready third pass: layout map, C# 5 rule, WidgetStrip ask rule&lt;/a&gt; (#417)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/415&quot;&gt;Busiest processes in the Windows hover card&lt;/a&gt; (#415)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/413&quot;&gt;Agent-ready second pass: verify skips a silent Docker, fast Windows check, runnable commands&lt;/a&gt; (#413)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.2.5</id>
+    <title>v1.2.5: pill moves into the shared top widget strip</title>
+    <updated>2026-11-25T23:28:57.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.2.5"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 3 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/402&quot;&gt;Use license, bug form, release notes config, Dependabot and editor settings&lt;/a&gt; (#402)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/400&quot;&gt;Agent-ready basics: AGENTS.md, settings, verify command, CI rules&lt;/a&gt; (#400)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/398&quot;&gt;Move the pill into the shared top widget strip&lt;/a&gt; (#398)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.2.4</id>
+    <title>v1.2.4: 38 bug fixes and 10 improvements</title>
+    <updated>2026-11-22T16:48:11.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.2.4"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/396&quot;&gt;26 bugs from the 2026-11-21 deep QA bug hunt&lt;/a&gt; (#396)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/213&quot;&gt;12 bugs from the 2026-11-21 QA bug hunt&lt;/a&gt; (#213)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/211&quot;&gt;Top10-mix 2026-11-21: 10 improvements&lt;/a&gt; (#211)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.2.3</id>
+    <title>v1.2.3: fewer antivirus triggers on Windows</title>
+    <updated>2026-11-21T04:53:46.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.2.3"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/199&quot;&gt;Windows: open the Run key for writing only when the old value exists&lt;/a&gt; (#199)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/197&quot;&gt;MacOS: trim the pill instead of vanishing when the menu bar is full&lt;/a&gt; (#197)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.2.2</id>
+    <title>v1.2.2: installer gets past a blocked folder</title>
+    <updated>2026-11-21T04:49:49.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.2.2"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/196&quot;&gt;Windows installer: new install folder, fall back to the repo folder when blocked&lt;/a&gt; (#196)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/193&quot;&gt;Windows installer: install outside a Store-app sandbox; build before stopping the widget&lt;/a&gt; (#193)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.2.1</id>
+    <title>v1.2.1: installer retries a blocked build</title>
+    <updated>2026-11-21T04:38:14.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.2.1"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/191&quot;&gt;Windows installer: retry a blocked build and explain Access is denied&lt;/a&gt; (#191)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.2.0</id>
+    <title>v1.2.0: Windows installer without PowerShell</title>
+    <updated>2026-11-21T02:59:09.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.2.0"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/189&quot;&gt;Windows: install without PowerShell, Startup shortcut, opt-in helper&lt;/a&gt; (#189)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.1.0</id>
+    <title>HW Widget 1.1.0</title>
+    <updated>2026-11-21T01:01:16.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.1.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/187&quot;&gt;Show the live download speed in the pill (DOWN cell)&lt;/a&gt; (#187)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/185&quot;&gt;Proprietary license, © Solarity AI LLC&lt;/a&gt; (#185)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.0.0</id>
+    <title>HW Widget 1.0.0</title>
+    <updated>2026-11-20T08:07:30.000Z</updated>
+    <link href="https://github.com/Solarity-AI/system-stats-widget/releases/tag/v1.0.0"/>
+    <content type="html">&lt;p&gt;6 merged pull requests: 0 features, 6 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/167&quot;&gt;Fix 16 QA bug-hunt findings across Windows, GNOME and macOS (#151-#166)&lt;/a&gt; (#167)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/113&quot;&gt;Windows: keep the pill above the taskbar after a taskbar click&lt;/a&gt; (#113)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/111&quot;&gt;GNOME 42-44 support, /sys listing on older GLib, sleep-safe NVIDIA polling&lt;/a&gt; (#111)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/97&quot;&gt;Windows helper: single-instance lock in the admin-only data folder&lt;/a&gt; (#97)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/67&quot;&gt;Fix 12 QA bug-hunt findings across Windows, GNOME and macOS&lt;/a&gt; (#67)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/2&quot;&gt;Windows: opt-in CPU temperature helper for admin-only sensors&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/github/</id>
+  <title>.github changes · Solarity AI</title>
+  <updated>2026-12-07T00:00:00.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/github/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/github/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github/#week-w2026-12-07</id>
+    <title>7–13 Dec 2026</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/github/#w2026-12-07"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/19&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#19)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/17&quot;&gt;Brand: Solarity AI attribution&lt;/a&gt; (#17)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github/#week-w2026-11-23</id>
+    <title>23–29 Nov 2026</title>
+    <updated>2026-11-23T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/github/#w2026-11-23"/>
+    <content type="html">&lt;p&gt;5 merged pull requests: 4 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/14&quot;&gt;Links name the renamed Solarity-AI repos&lt;/a&gt; (#14)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/12&quot;&gt;List ci-widget on the org profile&lt;/a&gt; (#12)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/10&quot;&gt;Offline verify script, agent permissions, gitignore&lt;/a&gt; (#10)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/8&quot;&gt;Profile tools, SUPPORT.md, Question form, starter CI and link check&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/6&quot;&gt;Agent-ready basics: AGENTS.md, settings, verify command, CI rules&lt;/a&gt; (#6)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github/#week-w2026-11-16</id>
+    <title>16–22 Nov 2026</title>
+    <updated>2026-11-16T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/github/#w2026-11-16"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/4&quot;&gt;Proprietary license, © Solarity AI LLC&lt;/a&gt; (#4)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github/#week-w2026-11-02</id>
+    <title>2–8 Nov 2026</title>
+    <updated>2026-11-02T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/github/#w2026-11-02"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 1 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/2&quot;&gt;Default issue and PR templates, contributing guide and code of conduct&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

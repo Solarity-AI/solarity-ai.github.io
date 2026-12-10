@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/</id>
   <title>pantheon-ai-weekly-usage-widgets changes · Solarity AI</title>
-  <updated>2026-12-10T06:26:02.000Z</updated>
+  <updated>2026-12-10T07:02:47.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/"/>
   <entry>
-    <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#unreleased-unreleased</id>
-    <title>Not released yet</title>
-    <updated>2026-12-10T06:26:02.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#unreleased"/>
-    <content type="html">&lt;p&gt;2 merged pull requests: 2 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/491&quot;&gt;Fourth Pantheon design pass: fill the 2560 width, pace cue in the pill, cool seat dots&lt;/a&gt; (#491)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/465&quot;&gt;Third Pantheon design pass: neutral numerals, hairline border, colour only for meaning&lt;/a&gt; (#465)&lt;/li&gt;&lt;/ul&gt;</content>
+    <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.15.0</id>
+    <title>v1.15.0</title>
+    <updated>2026-12-10T07:02:47.000Z</updated>
+    <link href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/releases/tag/v1.15.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 4 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/500&quot;&gt;Release 1.15.0&lt;/a&gt; (#500)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/493&quot;&gt;Pantheon in the HW widget&amp;#39;s colours: rainbow rim, hue labels, level ramp&lt;/a&gt; (#493)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/491&quot;&gt;Fourth Pantheon design pass: fill the 2560 width, pace cue in the pill, cool seat dots&lt;/a&gt; (#491)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/465&quot;&gt;Third Pantheon design pass: neutral numerals, hairline border, colour only for meaning&lt;/a&gt; (#465)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.14.0</id>

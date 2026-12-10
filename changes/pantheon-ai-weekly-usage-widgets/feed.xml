@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/</id>
   <title>pantheon-ai-weekly-usage-widgets changes · Solarity AI</title>
-  <updated>2026-12-10T07:29:08.000Z</updated>
+  <updated>2026-12-10T13:54:51.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-10T13:54:51.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#unreleased"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/504&quot;&gt;Keep Pantheon&amp;#39;s system-stats colours&lt;/a&gt; (#504)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.16.0</id>
     <title>v1.16.0</title>

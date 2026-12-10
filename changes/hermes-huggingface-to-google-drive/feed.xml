@@ -2,9 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/hermes-huggingface-to-google-drive/</id>
   <title>hermes-huggingface-to-google-drive changes · Solarity AI</title>
-  <updated>2026-12-10T21:16:19.859Z</updated>
+  <updated>2026-12-07T00:00:00.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/hermes-huggingface-to-google-drive/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/hermes-huggingface-to-google-drive/"/>
-
+  <entry>
+    <id>https://solarity-ai.github.io/changes/hermes-huggingface-to-google-drive/#week-w2026-12-07</id>
+    <title>7–13 Dec 2026</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/hermes-huggingface-to-google-drive/#w2026-12-07"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 1 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/hermes-huggingface-to-google-drive/pull/4&quot;&gt;Hermes: rename and landing page with archive planner&lt;/a&gt; (#4)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
 </feed>

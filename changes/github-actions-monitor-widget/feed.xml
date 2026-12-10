@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/</id>
   <title>github-actions-monitor-widget changes · Solarity AI</title>
-  <updated>2026-12-10T19:59:13.000Z</updated>
+  <updated>2026-12-10T20:51:11.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/"/>
   <entry>
-    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#unreleased-unreleased</id>
-    <title>Not released yet</title>
-    <updated>2026-12-10T19:59:13.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/#unreleased"/>
-    <content type="html">&lt;p&gt;3 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/294&quot;&gt;Pill matches the System Stats pill&amp;#39;s size and stops stretching on the strip&lt;/a&gt; (#294)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/277&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#277)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/275&quot;&gt;Publish a release when a merge bumps the version&lt;/a&gt; (#275)&lt;/li&gt;&lt;/ul&gt;</content>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.8.0</id>
+    <title>v1.8.0</title>
+    <updated>2026-12-10T20:51:11.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.8.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 1 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/296&quot;&gt;Release 1.8.0&lt;/a&gt; (#296)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/294&quot;&gt;Pill matches the System Stats pill&amp;#39;s size and stops stretching on the strip&lt;/a&gt; (#294)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/277&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#277)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/275&quot;&gt;Publish a release when a merge bumps the version&lt;/a&gt; (#275)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.7.0</id>

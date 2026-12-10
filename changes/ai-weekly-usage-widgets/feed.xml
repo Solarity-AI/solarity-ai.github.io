@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/</id>
+  <title>ai-weekly-usage-widgets changes · Solarity AI</title>
+  <updated>2026-12-08T06:31:08.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-08T06:31:08.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#unreleased"/>
+    <content type="html">&lt;p&gt;12 merged pull requests: 6 features, 6 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/412&quot;&gt;The Website deploy runs in its own job after the build&lt;/a&gt; (#412)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/411&quot;&gt;Release 1.12.0&lt;/a&gt; (#411)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/409&quot;&gt;Old and missing readings no longer look current&lt;/a&gt; (#409)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/405&quot;&gt;Card verdict capsule, plain section headers, chart scale and now line, larger pill line&lt;/a&gt; (#405)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/393&quot;&gt;The Antigravity collector skips hub files of closed sessions&lt;/a&gt; (#393)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/392&quot;&gt;The website and macOS guide name the Antigravity widget&lt;/a&gt; (#392)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/341&quot;&gt;A null weekly or session window after a reset is 0% used on Windows&lt;/a&gt; (#341)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/340&quot;&gt;The Windows details card fills the work area, with 10% roomier text&lt;/a&gt; (#340)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/337&quot;&gt;A null weekly or session window after a reset is 0% used&lt;/a&gt; (#337)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/336&quot;&gt;Brand: Solarity AI attribution&lt;/a&gt; (#336)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/332&quot;&gt;Top 10 quick wins: clock-jump history on macOS and Linux, macOS fetch timeout, no stray .tmp files&lt;/a&gt; (#332)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/331&quot;&gt;Agent-ready top 10&lt;/a&gt; (#331)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.11.0</id>
+    <title>v1.11.0</title>
+    <updated>2026-12-07T07:35:29.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.11.0"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/330&quot;&gt;Release 1.11.0&lt;/a&gt; (#330)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/328&quot;&gt;The docs match the code&lt;/a&gt; (#328)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/324&quot;&gt;The usage cards open and close on a click only&lt;/a&gt; (#324)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.10.0</id>
+    <title>v1.10.0</title>
+    <updated>2026-12-06T05:18:15.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.10.0"/>
+    <content type="html">&lt;p&gt;13 merged pull requests: 5 features, 8 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/322&quot;&gt;Daily 00:00 release updater in every Windows installer, version 1.10.0&lt;/a&gt; (#322)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/320&quot;&gt;Widget strip version 4 (the CI pill fills the strip)&lt;/a&gt; (#320)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/318&quot;&gt;A click outside the widgets closes a pinned card&lt;/a&gt; (#318)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/316&quot;&gt;A screenshot no longer hides the top strip&lt;/a&gt; (#316)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/315&quot;&gt;A screenshot no longer hides the pill&lt;/a&gt; (#315)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/313&quot;&gt;Name the GNOME install checks after their Test Cases&lt;/a&gt; (#313)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/300&quot;&gt;Keep pace rows on a too-tall card, survive huge Codex reset times&lt;/a&gt; (#300)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/186&quot;&gt;Widgets start again after the 80% card change, with a start-up smoke test&lt;/a&gt; (#186)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/184&quot;&gt;Hover card 80% x 80% of the screen, pills on the strip v2 layout&lt;/a&gt; (#184)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/182&quot;&gt;No pink or rose colours in the usage widgets&lt;/a&gt; (#182)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/180&quot;&gt;Draw the big share-used number on the card&lt;/a&gt; (#180)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/178&quot;&gt;Hover card 80% of the screen wide, blank line between pace breakdown lines&lt;/a&gt; (#178)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/176&quot;&gt;Drop the agent-added rule against running the installers&lt;/a&gt; (#176)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.9.0</id>
+    <title>v1.9.0</title>
+    <updated>2026-11-29T01:27:22.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.9.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 2 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/174&quot;&gt;Release: 1.9.0&lt;/a&gt; (#174)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/172&quot;&gt;Drop old repo names from WidgetStrip.cs comment&lt;/a&gt; (#172)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/169&quot;&gt;Half-screen hover card with every limit, local reset times and a larger chart&lt;/a&gt; (#169)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/167&quot;&gt;Rename README title to AI Weekly Usage Widgets&lt;/a&gt; (#167)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.8.0</id>
+    <title>v1.8.0</title>
+    <updated>2026-11-28T23:28:04.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.8.0"/>
+    <content type="html">&lt;p&gt;9 merged pull requests: 6 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/165&quot;&gt;Release: 1.8.0&lt;/a&gt; (#165)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/163&quot;&gt;Run the GNOME extension tests on pull requests that touch linux/&lt;/a&gt; (#163)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/162&quot;&gt;GNOME top-bar extension for Linux&lt;/a&gt; (#162)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/160&quot;&gt;Live settings reload and --render / --probe test modes&lt;/a&gt; (#160)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/158&quot;&gt;Installer rollback when an update fails&lt;/a&gt; (#158)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/156&quot;&gt;Privacy check in verify&lt;/a&gt; (#156)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/154&quot;&gt;Links name the renamed Solarity-AI repos&lt;/a&gt; (#154)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/152&quot;&gt;Bug form and SECURITY.md name the Antigravity widget&lt;/a&gt; (#152)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/148&quot;&gt;Agent config covers the Antigravity widget&lt;/a&gt; (#148)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.7.0</id>
+    <title>v1.7.0</title>
+    <updated>2026-11-27T05:35:46.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.7.0"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/143&quot;&gt;Antigravity usage widget&lt;/a&gt; (#143)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/141&quot;&gt;Cancel the older macOS run when a pull request gets a new push&lt;/a&gt; (#141)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/139&quot;&gt;Agent commands that work in Git Bash, PowerShell guardrails, check per change&lt;/a&gt; (#139)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.6.0</id>
+    <title>v1.6.0</title>
+    <updated>2026-11-25T23:33:24.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.6.0"/>
+    <content type="html">&lt;p&gt;6 merged pull requests: 3 features, 3 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/130&quot;&gt;Keep Claude readings when .claude.json has case-duplicate keys, and say why there is no reading&lt;/a&gt; (#130)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/128&quot;&gt;Headless watchdog launcher on Windows 10 2004+&lt;/a&gt; (#128)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/126&quot;&gt;Use license, release notes config, CODEOWNERS and docs index&lt;/a&gt; (#126)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/124&quot;&gt;Agent-ready basics: AGENTS.md, settings, verify command, CI rules&lt;/a&gt; (#124)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/122&quot;&gt;Read install-last.log while the transcript holds it open&lt;/a&gt; (#122)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/120&quot;&gt;Move the pill into a shared top strip&lt;/a&gt; (#120)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.5.5</id>
+    <title>v1.5.5</title>
+    <updated>2026-11-21T04:56:11.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.5.5"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 1 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/118&quot;&gt;Warn when the saved Claude sign-in is another account, v1.5.5&lt;/a&gt; (#118)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.5.4</id>
+    <title>v1.5.4: pace for both limits, always</title>
+    <updated>2026-11-21T03:02:23.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.5.4"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/116&quot;&gt;Always show both pace boxes, No session when no 5-hour session runs&lt;/a&gt; (#116)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/114&quot;&gt;Proprietary license, © Solarity AI LLC&lt;/a&gt; (#114)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.5.3</id>
+    <title>v1.5.3: deep QA pass, 23 fixes</title>
+    <updated>2026-11-20T08:11:04.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.5.3"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/112&quot;&gt;Deep QA pass, 23 bugs fixed, README and website refresh, v1.5.3&lt;/a&gt; (#112)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/87&quot;&gt;Cap the Pages deploy at 10 minutes and cancel superseded PR runs&lt;/a&gt; (#87)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.5.2</id>
+    <title>v1.5.2</title>
+    <updated>2026-11-19T04:38:56.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.5.2"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/85&quot;&gt;Release v1.5.2&lt;/a&gt; (#85)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/83&quot;&gt;Keep the pills above the taskbar after a taskbar click&lt;/a&gt; (#83)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.5.1</id>
+    <title>v1.5.1</title>
+    <updated>2026-11-19T02:47:57.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.5.1"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/81&quot;&gt;Release v1.5.1&lt;/a&gt; (#81)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/77&quot;&gt;Top 10 mix: durable writes, isolated tests, Sign in again wording, -Suite, behavior checks, warnings, lint gate&lt;/a&gt; (#77)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.5.0</id>
+    <title>v1.5.0</title>
+    <updated>2026-11-18T22:34:02.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.5.0"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 1 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/68&quot;&gt;Hover card shows when the 5-hour session runs out at the current pace; release v1.5.0&lt;/a&gt; (#68)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.4.3</id>
+    <title>v1.4.3</title>
+    <updated>2026-11-18T19:17:39.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.4.3"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/66&quot;&gt;Mac app: CI, crash and install fixes, docs and website; release v1.4.3&lt;/a&gt; (#66)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.4.2</id>
+    <title>v1.4.2</title>
+    <updated>2026-11-18T13:54:55.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.4.2"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/55&quot;&gt;Say &amp;quot;% used&amp;quot; in the pace lines and installer; release v1.4.2&lt;/a&gt; (#55)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.4.1</id>
+    <title>v1.4.1</title>
+    <updated>2026-11-18T13:35:49.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.4.1"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/53&quot;&gt;Find the desktop app&amp;#39;s bundled Claude Code for renewal and sign-in; release v1.4.1&lt;/a&gt; (#53)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.4.0</id>
+    <title>v1.4.0</title>
+    <updated>2026-11-18T02:09:18.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.4.0"/>
+    <content type="html">&lt;p&gt;5 merged pull requests: 2 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/51&quot;&gt;Release v1.4.0&lt;/a&gt; (#51)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/49&quot;&gt;Show the share used, not the share left&lt;/a&gt; (#49)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/47&quot;&gt;Show the share used, not the share left&lt;/a&gt; (#47)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/45&quot;&gt;MacOS menu-bar version of the Claude widget&lt;/a&gt; (#45)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/43&quot;&gt;Pill names its limit, weekly or 5-hour&lt;/a&gt; (#43)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.3.1</id>
+    <title>v1.3.1</title>
+    <updated>2026-11-16T23:09:01.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.3.1"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/41&quot;&gt;QA bug hunt fixes (v1.3.1)&lt;/a&gt; (#41)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.3.0</id>
+    <title>v1.3.0</title>
+    <updated>2026-11-16T22:39:59.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.3.0"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/27&quot;&gt;Narrower pill, pills that stay visible, tighter limit (v1.3.0)&lt;/a&gt; (#27)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.2.0</id>
+    <title>v1.2.0</title>
+    <updated>2026-11-16T22:29:55.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.2.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/26&quot;&gt;Watchdog restarts a widget that died or hung&lt;/a&gt; (#26)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/21&quot;&gt;Bump the actions group with 4 updates&lt;/a&gt; (#21)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.1.0</id>
+    <title>v1.1.0</title>
+    <updated>2026-11-14T20:37:25.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.1.0"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/20&quot;&gt;10 quick wins and release 1.1.0&lt;/a&gt; (#20)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/ai-weekly-usage-widgets/#release-v1.0.0</id>
+    <title>v1.0.0</title>
+    <updated>2026-11-14T16:10:27.000Z</updated>
+    <link href="https://github.com/Solarity-AI/ai-weekly-usage-widgets/releases/tag/v1.0.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 3 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/8&quot;&gt;GitHub Pages website&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/6&quot;&gt;Versioned releases with downloadable zips&lt;/a&gt; (#6)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/4&quot;&gt;Remove the open-source license&lt;/a&gt; (#4)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-weekly-usage-widgets/pull/2&quot;&gt;Publish the Claude and Codex usage taskbar widgets&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

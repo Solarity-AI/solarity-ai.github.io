@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/</id>
   <title>github-actions-monitor-widget changes · Solarity AI</title>
-  <updated>2026-12-11T05:07:54.000Z</updated>
+  <updated>2026-12-11T15:42:58.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/"/>
   <entry>
-    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#unreleased-unreleased</id>
-    <title>Not released yet</title>
-    <updated>2026-12-11T05:07:54.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/#unreleased"/>
-    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/304&quot;&gt;Release on main failed because the merge and its tag both published 1.9.0&lt;/a&gt; (#304)&lt;/li&gt;&lt;/ul&gt;</content>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.10.0</id>
+    <title>v1.10.0</title>
+    <updated>2026-12-11T15:42:58.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.10.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/307&quot;&gt;Show completed runs of the last 24 hours&lt;/a&gt; (#307)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/304&quot;&gt;Release on main failed because the merge and its tag both published 1.9.0&lt;/a&gt; (#304)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.9.0</id>

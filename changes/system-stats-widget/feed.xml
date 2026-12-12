@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/system-stats-widget/</id>
   <title>system-stats-widget changes · Solarity AI</title>
-  <updated>2026-12-12T04:24:19.000Z</updated>
+  <updated>2026-12-12T10:08:15.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/system-stats-widget/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/system-stats-widget/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/system-stats-widget/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-12T10:08:15.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/system-stats-widget/#unreleased"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 1 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/550&quot;&gt;AGENTS.md: work tracking in this repo&amp;#39;s 2 projects&lt;/a&gt; (#550)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.9.0</id>
     <title>v1.9.0</title>

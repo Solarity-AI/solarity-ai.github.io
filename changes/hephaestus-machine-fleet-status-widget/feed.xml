@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/</id>
   <title>hephaestus-machine-fleet-status-widget changes · Solarity AI</title>
-  <updated>2026-12-10T21:44:20.000Z</updated>
+  <updated>2026-12-12T04:27:22.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/"/>
   <entry>
-    <id>https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/#unreleased-unreleased</id>
-    <title>Not released yet</title>
-    <updated>2026-12-10T21:44:20.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/#unreleased"/>
-    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/hephaestus-machine-fleet-status-widget/pull/200&quot;&gt;Apply the Solarity AI public-repository standard&lt;/a&gt; (#200)&lt;/li&gt;&lt;/ul&gt;</content>
+    <id>https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/#release-v1.7.0</id>
+    <title>v1.7.0</title>
+    <updated>2026-12-12T04:27:22.000Z</updated>
+    <link href="https://github.com/Solarity-AI/hephaestus-machine-fleet-status-widget/releases/tag/v1.7.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/hephaestus-machine-fleet-status-widget/pull/202&quot;&gt;Check for a newer release every hour, release 1.7.0&lt;/a&gt; (#202)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/hephaestus-machine-fleet-status-widget/pull/200&quot;&gt;Apply the Solarity AI public-repository standard&lt;/a&gt; (#200)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/hephaestus-machine-fleet-status-widget/#release-v1.6.0</id>

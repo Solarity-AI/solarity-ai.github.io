@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/ai-chat-enter-for-newline/</id>
   <title>ai-chat-enter-for-newline changes · Solarity AI</title>
-  <updated>2026-12-10T21:38:50.000Z</updated>
+  <updated>2026-12-12T05:24:50.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/ai-chat-enter-for-newline/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/ai-chat-enter-for-newline/"/>
   <entry>
     <id>https://solarity-ai.github.io/changes/ai-chat-enter-for-newline/#unreleased-unreleased</id>
     <title>Not released yet</title>
-    <updated>2026-12-10T21:38:50.000Z</updated>
+    <updated>2026-12-12T05:24:50.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/ai-chat-enter-for-newline/#unreleased"/>
-    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-chat-enter-for-newline/pull/119&quot;&gt;Align with the public-repository standard&lt;/a&gt; (#119)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-chat-enter-for-newline/pull/107&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#107)&lt;/li&gt;&lt;/ul&gt;</content>
+    <content type="html">&lt;p&gt;3 merged pull requests: 1 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-chat-enter-for-newline/pull/121&quot;&gt;AGENTS.md: work tracking in this repo&amp;#39;s 2 projects&lt;/a&gt; (#121)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-chat-enter-for-newline/pull/119&quot;&gt;Align with the public-repository standard&lt;/a&gt; (#119)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/ai-chat-enter-for-newline/pull/107&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#107)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/ai-chat-enter-for-newline/#release-v1.2.1</id>

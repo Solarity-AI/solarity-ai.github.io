@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/solarity-coding-agent-starter-kit/</id>
+  <title>solarity-coding-agent-starter-kit changes · Solarity AI</title>
+  <updated>2026-12-07T00:00:00.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/solarity-coding-agent-starter-kit/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/solarity-coding-agent-starter-kit/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/solarity-coding-agent-starter-kit/#week-w2026-12-07</id>
+    <title>7–13 Dec 2026</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/solarity-coding-agent-starter-kit/#w2026-12-07"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solarity-coding-agent-starter-kit/pull/7&quot;&gt;Pages site: the kit at a glance&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solarity-coding-agent-starter-kit/pull/5&quot;&gt;AGENTS.md: remove internal work-tracking details&lt;/a&gt; (#5)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solarity-coding-agent-starter-kit/pull/3&quot;&gt;AGENTS.md: work tracking in this repo&amp;#39;s 2 projects&lt;/a&gt; (#3)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

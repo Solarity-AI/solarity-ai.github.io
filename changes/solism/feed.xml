@@ -2,9 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/solism/</id>
   <title>solism changes · Solarity AI</title>
-  <updated>2026-12-13T04:18:06.538Z</updated>
+  <updated>2026-12-07T00:00:00.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/solism/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/solism/"/>
-
+  <entry>
+    <id>https://solarity-ai.github.io/changes/solism/#week-w2026-12-07</id>
+    <title>7–13 Dec 2026</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/solism/#w2026-12-07"/>
+    <content type="html">&lt;p&gt;5 merged pull requests: 0 features, 5 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solism/pull/11&quot;&gt;Derive question references from their Codex chapters&lt;/a&gt; (#11)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solism/pull/9&quot;&gt;Update the supported TypeScript checker and deduplicate build tools&lt;/a&gt; (#9)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solism/pull/7&quot;&gt;Preserve practice progress across clock and storage changes&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solism/pull/5&quot;&gt;Cover continuous reading and shared practice journeys&lt;/a&gt; (#5)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/solism/pull/3&quot;&gt;Harden static asset publication and HTTPS delivery&lt;/a&gt; (#3)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
 </feed>

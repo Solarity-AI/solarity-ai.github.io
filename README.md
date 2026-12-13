@@ -2,6 +2,10 @@
 
 # solarity-ai.github.io
 
+<!-- solarity-loc:start -->
+![<50 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 Solarity AI's GitHub Pages site.
 
 - [`/changes/`](https://solarity-ai.github.io/changes/): what changed in each of our public repos, with releases, merged pull requests and a weekly summary in plain words.

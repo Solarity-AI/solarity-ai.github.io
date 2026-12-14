@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <title>pantheon-ai-weekly-usage-widgets changes · Solarity AI</title>
 <meta name="description" content="Pantheon: a Windows taskbar widget that shows the weekly usage of every Claude, Codex and Antigravity account on your team, read from Olympus.">
-<meta name="generated" content="2026-12-14T23:16:29.081Z">
+<meta name="generated" content="2026-12-14T23:46:45.103Z">
 <link rel="alternate" type="application/atom+xml" title="pantheon-ai-weekly-usage-widgets changes · Solarity AI" href="feed.xml">
 <link rel="stylesheet" href="../assets/site.css">
 <noscript><style>.entry[hidden]{display:grid!important}.row[hidden]{display:block!important}</style></noscript>
@@ -18,16 +18,16 @@
 <header class="repo-head">
 <h1 class="repo-name">pantheon-ai-weekly-usage-widgets</h1>
 <p class="lede">Pantheon: a Windows taskbar widget that shows the weekly usage of every Claude, Codex and Antigravity account on your team, read from Olympus.</p>
-<p class="meta"><span><span class="tag">v1.26.0</span> released 14 Dec 2026</span><span>Public</span><span><a href="https://solarity-ai.github.io/pantheon-ai-weekly-usage-widgets/">Live site</a></span><span><a href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets">On GitHub</a></span><span><a href="feed.xml">Atom feed</a></span></p>
+<p class="meta"><span><span class="tag">v1.27.0</span> released 14 Dec 2026</span><span>Public</span><span><a href="https://solarity-ai.github.io/pantheon-ai-weekly-usage-widgets/">Live site</a></span><span><a href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets">On GitHub</a></span><span><a href="feed.xml">Atom feed</a></span></p>
 </header>
 <aside class="rail" aria-label="This week and releases">
 <section class="week">
 <h2>This week</h2>
-<dl class="week-nums"><div><dt>Features</dt><dd>31</dd></div><div><dt>Fixes</dt><dd>19</dd></div><div><dt>PRs merged</dt><dd>52</dd></div></dl>
-<ul class="highlights"><li>Features: Show 2 decimals only in 99% band in Pantheon v1.27.0; Add redeemable weekly Reset column in Pantheon v1.26.0; Show 2-decimal percentages and whole-percent markers in Pantheon v1.25.0 and 28 more.</li><li>Fixes: Retry a vanished Add-Type .dll and keep child stderr from ending the test run; Update the README code size badge; Seats follow Olympus collector renames and account names and 16 more.</li><li>Docs: Keep Pantheon&#39;s system-stats colours.</li></ul>
+<dl class="week-nums"><div><dt>Features</dt><dd>31</dd></div><div><dt>Fixes</dt><dd>18</dd></div><div><dt>PRs merged</dt><dd>51</dd></div></dl>
+<ul class="highlights"><li>Pantheon now warns when each weekly limit will run out before it resets, and shows how much was used in the last 6 and 24 hours.</li><li>Pantheon now shows Grok weekly usage and a weekly Reset column, and seats keep their correct names when accounts are renamed in Olympus.</li><li>Pantheon checks for a newer release every hour on Windows, macOS and Linux, so everyone stays on the latest version without extra effort.</li></ul><p class="quiet ai-note">Summarized by AI from the merged pull requests.</p>
 </section>
 <section class="trend"><h2>12-week trend</h2><span class="bars" role="img" aria-label="Merged pull requests per week, last 12 weeks: 0, 0, 0, 0, 0, 0, 6, 21, 23, 12, 55, 5"><i style="--h:0%"></i><i style="--h:0%"></i><i style="--h:0%"></i><i style="--h:0%"></i><i style="--h:0%"></i><i style="--h:0%"></i><i style="--h:11%"></i><i style="--h:38%"></i><i style="--h:42%"></i><i style="--h:22%"></i><i style="--h:100%"></i><i style="--h:9%"></i></span><p class="trend-axis"><span>28 Sept</span><span>This week</span></p></section>
-<nav class="jump" aria-label="Releases"><h2>Releases</h2><ol><li><a href="#r-v1.26.0">v1.26.0 <span>14 Dec</span></a></li><li><a href="#r-v1.25.0">v1.25.0 <span>14 Dec</span></a></li><li><a href="#r-v1.24.0">v1.24.0 <span>14 Dec</span></a></li><li><a href="#r-v1.23.0">v1.23.0 <span>14 Dec</span></a></li><li><a href="#r-v1.22.0">v1.22.0 <span>13 Dec</span></a></li><li><a href="#r-v1.21.0">v1.21.0 <span>12 Dec</span></a></li></ol></nav>
+<nav class="jump" aria-label="Releases"><h2>Releases</h2><ol><li><a href="#r-v1.27.0">v1.27.0 <span>14 Dec</span></a></li><li><a href="#r-v1.26.0">v1.26.0 <span>14 Dec</span></a></li><li><a href="#r-v1.25.0">v1.25.0 <span>14 Dec</span></a></li><li><a href="#r-v1.24.0">v1.24.0 <span>14 Dec</span></a></li><li><a href="#r-v1.23.0">v1.23.0 <span>14 Dec</span></a></li><li><a href="#r-v1.22.0">v1.22.0 <span>13 Dec</span></a></li></ol></nav>
 </aside>
 <section class="tools" aria-label="Filter changes">
 <label class="search"><span>Search changes</span><input type="search" data-q placeholder="Words or PR number"></label>
@@ -36,11 +36,11 @@
 </section>
 <div class="list-head"><p class="count" data-count aria-live="polite">122 of 122 changes</p><button type="button" class="link-button" data-clear hidden>Clear filters</button></div>
 <ol class="timeline" data-list>
-<li class="entry entry-unreleased" id="unreleased" data-ms="1797290025000" data-title="not released yet">
-<p class="gutter"><time datetime="2026-12-14T23:13:45.000Z">14 Dec</time></p>
+<li class="entry entry-release" id="r-v1.27.0" data-ms="1797290151000" data-title="v1.27.0">
+<p class="gutter"><time datetime="2026-12-14T23:15:51.000Z">14 Dec</time></p>
 <details>
-<summary><h3 class="entry-title">Not released yet</h3><span class="entry-nums"><span data-n="all" data-one="PR" data-many="PRs"><b>1</b> PR</span><span data-n="feat" data-one="feature" data-many="features"><b>1</b> feature</span><span data-n="fix" data-one="fix" data-many="fixes"><b>0</b> fixes</span></span></summary>
-<div class="entry-body"><div class="pr-groups"><div class="pr-group" data-g="feat"><h4>Features <span data-gc>1</span></h4><ul class="prs"><li data-g="feat"><a href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/583">Show 2 decimals only in 99% band in Pantheon v1.27.0</a> <span class="pr-meta">#583</span> <span class="pr-meta">14 Dec</span></li></ul></div></div></div>
+<summary><h3 class="entry-title">v1.27.0</h3><span class="entry-nums"><span data-n="all" data-one="PR" data-many="PRs"><b>1</b> PR</span><span data-n="feat" data-one="feature" data-many="features"><b>1</b> feature</span><span data-n="fix" data-one="fix" data-many="fixes"><b>0</b> fixes</span></span></summary>
+<div class="entry-body"><div class="notes"><p>Changed (Windows): every percentage in the taskbar pill, overview, seat detail, chart, tooltips and alerts now shows as a whole number (values under 99 never round up to 99; 100 shows as 100%) except in [99, 100), which truncates to 2 decimals (such as 99.37%). The ≈ whole-percent marker is dropped wherever only whole numbers are shown; stored readings keep 2-decimal precision and wholePercent flags.</p><p>Verify a download in PowerShell: Get-FileHash .\ai-usage-taskbar-widgets.zip and compare with SHA256SUMS.txt.</p><p><a href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/releases/tag/v1.27.0">Release on GitHub</a></p></div><div class="pr-groups"><div class="pr-group" data-g="feat"><h4>Features <span data-gc>1</span></h4><ul class="prs"><li data-g="feat"><a href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/583">Show 2 decimals only in 99% band in Pantheon v1.27.0</a> <span class="pr-meta">#583</span> <span class="pr-meta">14 Dec</span></li></ul></div></div></div>
 </details>
 </li>
 <li class="entry entry-release" id="r-v1.26.0" data-ms="1797288204000" data-title="v1.26.0">

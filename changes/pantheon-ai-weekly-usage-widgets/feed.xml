@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/</id>
   <title>pantheon-ai-weekly-usage-widgets changes · Solarity AI</title>
-  <updated>2026-12-14T18:11:35.000Z</updated>
+  <updated>2026-12-14T19:22:09.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.24.0</id>
+    <title>v1.24.0</title>
+    <updated>2026-12-14T19:22:09.000Z</updated>
+    <link href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/releases/tag/v1.24.0"/>
+    <content type="html">&lt;p&gt;1 merged pull requests: 1 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/577&quot;&gt;Show when each weekly limit runs out before reset in Pantheon 1.24.0&lt;/a&gt; (#577)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.23.0</id>
     <title>v1.23.0</title>
@@ -208,12 +215,5 @@
     <updated>2026-11-16T23:09:01.000Z</updated>
     <link href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/releases/tag/v1.3.1"/>
     <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/41&quot;&gt;QA bug hunt fixes (v1.3.1)&lt;/a&gt; (#41)&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>https://solarity-ai.github.io/changes/pantheon-ai-weekly-usage-widgets/#release-v1.3.0</id>
-    <title>v1.3.0</title>
-    <updated>2026-11-16T22:39:59.000Z</updated>
-    <link href="https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/releases/tag/v1.3.0"/>
-    <content type="html">&lt;p&gt;1 merged pull requests: 0 features, 1 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/pantheon-ai-weekly-usage-widgets/pull/27&quot;&gt;Narrower pill, pills that stay visible, tighter limit (v1.3.0)&lt;/a&gt; (#27)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

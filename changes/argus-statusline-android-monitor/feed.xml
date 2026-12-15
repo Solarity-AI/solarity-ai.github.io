@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/</id>
+  <title>argus-statusline-android-monitor changes · Solarity AI</title>
+  <updated>2026-12-15T22:09:05.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.0</id>
+    <title>StatusLine 1.2.0</title>
+    <updated>2026-12-15T22:09:05.000Z</updated>
+    <link href="https://github.com/Solarity-AI/argus-statusline-android-monitor/releases/tag/v1.2.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 3 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/8&quot;&gt;Network speed, alerts, History and export (1.1.0)&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/6&quot;&gt;Prepare StatusLine for public release&lt;/a&gt; (#6)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/4&quot;&gt;Show real CPU and GPU and keep C, G and R right of the camera (1.0.1)&lt;/a&gt; (#4)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/2&quot;&gt;Build StatusLine with safe status bar placement and on-device checks&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

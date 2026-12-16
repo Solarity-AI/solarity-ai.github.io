@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/system-stats-widget/</id>
   <title>system-stats-widget changes · Solarity AI</title>
-  <updated>2026-12-15T04:56:16.000Z</updated>
+  <updated>2026-12-16T02:33:48.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/system-stats-widget/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/system-stats-widget/"/>
   <entry>
     <id>https://solarity-ai.github.io/changes/system-stats-widget/#unreleased-unreleased</id>
     <title>Not released yet</title>
-    <updated>2026-12-15T04:56:16.000Z</updated>
+    <updated>2026-12-16T02:33:48.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/system-stats-widget/#unreleased"/>
-    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/558&quot;&gt;Show the issue, user impact, risk and proof on pull requests&lt;/a&gt; (#558)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/556&quot;&gt;Add data-pages rule&lt;/a&gt; (#556)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/554&quot;&gt;Update the README code size badge&lt;/a&gt; (#554)&lt;/li&gt;&lt;/ul&gt;</content>
+    <content type="html">&lt;p&gt;4 merged pull requests: 2 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/559&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#559)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/558&quot;&gt;Show the issue, user impact, risk and proof on pull requests&lt;/a&gt; (#558)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/556&quot;&gt;Add data-pages rule&lt;/a&gt; (#556)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/system-stats-widget/pull/554&quot;&gt;Update the README code size badge&lt;/a&gt; (#554)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/system-stats-widget/#release-v1.10.0</id>

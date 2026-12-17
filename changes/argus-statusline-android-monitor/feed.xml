@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/</id>
   <title>argus-statusline-android-monitor changes · Solarity AI</title>
-  <updated>2026-12-16T01:17:01.000Z</updated>
+  <updated>2026-12-17T02:04:58.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/"/>
   <entry>
-    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#unreleased-unreleased</id>
-    <title>Not released yet</title>
-    <updated>2026-12-16T01:17:01.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#unreleased"/>
-    <content type="html">&lt;p&gt;1 merged pull request: 0 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/1&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#1)&lt;/li&gt;&lt;/ul&gt;</content>
+    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.1</id>
+    <title>StatusLine 1.2.1</title>
+    <updated>2026-12-17T02:04:58.000Z</updated>
+    <link href="https://github.com/Solarity-AI/argus-statusline-android-monitor/releases/tag/v1.2.1"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 0 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/3&quot;&gt;Restore opted-in Wireless debugging when Wi-Fi returns&lt;/a&gt; (#3)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/1&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#1)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.0</id>

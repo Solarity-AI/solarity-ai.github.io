@@ -2,15 +2,27 @@
 
 # solarity-ai.github.io
 
+**Live demo:** https://solarity-ai.github.io/changes/
+
 <!-- solarity-loc:start -->
 ![<50 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
 
 Solarity AI's GitHub Pages site.
 
-- [`/changes/`](https://solarity-ai.github.io/changes/): what changed in each of our public repos, with releases, merged pull requests and a weekly summary in plain words.
+- `/changes/`: what changed in each of our public repos, with releases, merged pull requests and a weekly summary in plain words.
 
-The pages are generated. Don't edit `changes/` by hand: a scheduled build overwrites it every 30 minutes.
+The pages are generated. Don't edit `changes/` by hand: the next build overwrites it.
+
+## Start with 1 command
+
+```
+./start.sh
+```
+
+It serves the site at http://127.0.0.1:8000/changes/ and needs only Python 3. `./start.sh --check` loads every page, feed and link once and stops.
+
+[What is proven](docs/what-is-proven.md) lists each claim with its check, and what has no proof yet.
 
 ## License
 

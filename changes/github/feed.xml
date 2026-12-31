@@ -2,42 +2,49 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/github/</id>
   <title>.github changes · Solarity AI</title>
-  <updated>2026-12-14T00:00:00.000Z</updated>
+  <updated>2026-12-23T23:20:57.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/github/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/github/"/>
   <entry>
+    <id>https://solarity-ai.github.io/changes/github/#week-w2026-12-21</id>
+    <title>21–27 Dec 2026</title>
+    <updated>2026-12-23T23:20:57.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/github/#w2026-12-21"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/88&quot;&gt;A line that starts with inline code no longer hides the rest of a ticket&lt;/a&gt; (#88)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/86&quot;&gt;Add an animated stats card to the profile page&lt;/a&gt; (#86)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/84&quot;&gt;Link the live profile, check the 1-command start in CI and add a proof page&lt;/a&gt; (#84)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>https://solarity-ai.github.io/changes/github/#week-w2026-12-14</id>
     <title>14–20 Dec 2026</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
+    <updated>2026-12-16T01:09:53.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/github/#w2026-12-14"/>
     <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/82&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#82)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/80&quot;&gt;Show the issue, user impact, risk and proof on pull requests&lt;/a&gt; (#80)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/78&quot;&gt;Validate and render versioned work requests&lt;/a&gt; (#78)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/github/#week-w2026-12-07</id>
     <title>7–13 Dec 2026</title>
-    <updated>2026-12-07T00:00:00.000Z</updated>
+    <updated>2026-12-13T02:28:12.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/github/#w2026-12-07"/>
     <content type="html">&lt;p&gt;5 merged pull requests: 2 features, 3 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/76&quot;&gt;Update the README code size badge&lt;/a&gt; (#76)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/63&quot;&gt;QA quick pass: profile repos, support form name, verify.py (52 to 88)&lt;/a&gt; (#63)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/21&quot;&gt;Link the changelog site from the org profile&lt;/a&gt; (#21)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/19&quot;&gt;Replace personal email with a public contact address&lt;/a&gt; (#19)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/17&quot;&gt;Brand: Solarity AI attribution&lt;/a&gt; (#17)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/github/#week-w2026-11-23</id>
     <title>23–29 Nov 2026</title>
-    <updated>2026-11-23T00:00:00.000Z</updated>
+    <updated>2026-11-28T20:43:22.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/github/#w2026-11-23"/>
     <content type="html">&lt;p&gt;5 merged pull requests: 4 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/14&quot;&gt;Links name the renamed Solarity-AI repos&lt;/a&gt; (#14)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/12&quot;&gt;List ci-widget on the org profile&lt;/a&gt; (#12)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/10&quot;&gt;Offline verify script, agent permissions, gitignore&lt;/a&gt; (#10)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/8&quot;&gt;Profile tools, SUPPORT.md, Question form, starter CI and link check&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/6&quot;&gt;Agent-ready basics: AGENTS.md, settings, verify command, CI rules&lt;/a&gt; (#6)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/github/#week-w2026-11-16</id>
     <title>16–22 Nov 2026</title>
-    <updated>2026-11-16T00:00:00.000Z</updated>
+    <updated>2026-11-20T16:15:47.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/github/#w2026-11-16"/>
     <content type="html">&lt;p&gt;1 merged pull request: 0 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/4&quot;&gt;Proprietary license, © Solarity AI LLC&lt;/a&gt; (#4)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/github/#week-w2026-11-02</id>
     <title>2–8 Nov 2026</title>
-    <updated>2026-11-02T00:00:00.000Z</updated>
+    <updated>2026-11-03T17:10:29.000Z</updated>
     <link href="https://solarity-ai.github.io/changes/github/#w2026-11-02"/>
     <content type="html">&lt;p&gt;1 merged pull request: 1 feature, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/.github/pull/2&quot;&gt;Default issue and PR templates, contributing guide and code of conduct&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>

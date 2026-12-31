@@ -2,13 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/</id>
   <title>github-actions-monitor-widget changes · Solarity AI</title>
-  <updated>2026-12-16T20:37:23.000Z</updated>
+  <updated>2026-12-30T05:35:37.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/github-actions-monitor-widget/"/>
   <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.17.0</id>
+    <title>v1.17.0 · 2026-12-29</title>
+    <updated>2026-12-30T05:35:37.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.17.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 feature, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/386&quot;&gt;Release 1.17.0&lt;/a&gt; (#386)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/355&quot;&gt;Old data marks only the running cell with Old CI data&lt;/a&gt; (#355)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.16.4</id>
+    <title>v1.16.4 · 2026-12-26</title>
+    <updated>2026-12-26T06:59:47.000Z</updated>
+    <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.16.4"/>
+    <content type="html">&lt;p&gt;7 merged pull requests: 3 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/353&quot;&gt;Release 1.16.4&lt;/a&gt; (#353)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/351&quot;&gt;The hourly call cap holds&lt;/a&gt; (#351)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/349&quot;&gt;A planned pause no longer shows as old data&lt;/a&gt; (#349)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/345&quot;&gt;Add a 1-command start, a proof page and exact wording on the site&lt;/a&gt; (#345)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/343&quot;&gt;Title releases with the version and date&lt;/a&gt; (#343)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/341&quot;&gt;Busy machines no longer show Needs attention when no runner list was read&lt;/a&gt; (#341)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/339&quot;&gt;1 release concurrency group and a publish step that accepts an existing release&lt;/a&gt; (#339)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>https://solarity-ai.github.io/changes/github-actions-monitor-widget/#release-v1.16.3</id>
-    <title>v1.16.3</title>
+    <title>v1.16.3 · 2026-12-16</title>
     <updated>2026-12-16T20:37:23.000Z</updated>
     <link href="https://github.com/Solarity-AI/github-actions-monitor-widget/releases/tag/v1.16.3"/>
     <content type="html">&lt;p&gt;4 merged pull requests: 2 features, 2 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/338&quot;&gt;Release 1.16.3&lt;/a&gt; (#338)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/336&quot;&gt;Route unassigned jobs to Waiting, classify hosted labels, discover repo runners&lt;/a&gt; (#336)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/334&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#334)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/github-actions-monitor-widget/pull/333&quot;&gt;Show the issue, user impact, risk and proof on pull requests&lt;/a&gt; (#333)&lt;/li&gt;&lt;/ul&gt;</content>

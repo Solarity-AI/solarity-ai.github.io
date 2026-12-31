@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/scripture-in-lean-template/</id>
+  <title>scripture-in-lean-template changes · Solarity AI</title>
+  <updated>2026-12-23T03:55:46.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/scripture-in-lean-template/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/scripture-in-lean-template/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/scripture-in-lean-template/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-23T03:55:46.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/scripture-in-lean-template/#unreleased"/>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/14&quot;&gt;The sample says only what Lean checks&lt;/a&gt; (#14)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/12&quot;&gt;Name the live demo on the 1st line and the state of each claim&lt;/a&gt; (#12)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/10&quot;&gt;The wording check leaves the words of a pinned text alone&lt;/a&gt; (#10)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/scripture-in-lean-template/#release-v0.1.0</id>
+    <title>v0.1.0 · 2026-12-21</title>
+    <updated>2026-12-22T05:10:03.000Z</updated>
+    <link href="https://github.com/Solarity-AI/scripture-in-lean-template/releases/tag/v0.1.0"/>
+    <content type="html">&lt;p&gt;4 merged pull requests: 4 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/8&quot;&gt;A book can leave chapters out and keep their numbers&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/6&quot;&gt;Tables fit a phone, texts can leave verses out&lt;/a&gt; (#6)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/4&quot;&gt;10 proven calendars and page fixes&lt;/a&gt; (#4)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/scripture-in-lean-template/pull/2&quot;&gt;Sample text, site and what is proven&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

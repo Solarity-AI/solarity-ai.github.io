@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/sacred-calendars-in-lean/</id>
+  <title>sacred-calendars-in-lean changes · Solarity AI</title>
+  <updated>2026-12-23T03:44:50.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/sacred-calendars-in-lean/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/sacred-calendars-in-lean/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/sacred-calendars-in-lean/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-23T03:44:50.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/sacred-calendars-in-lean/#unreleased"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 1 feature, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/sacred-calendars-in-lean/pull/7&quot;&gt;The texts name the Islamic table, the first years and what the sources say&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/sacred-calendars-in-lean/pull/5&quot;&gt;Name the live demo on the 1st line and the state of each claim&lt;/a&gt; (#5)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/sacred-calendars-in-lean/#release-v0.1.0</id>
+    <title>v0.1.0 · 2026-12-21</title>
+    <updated>2026-12-22T05:32:28.000Z</updated>
+    <link href="https://github.com/Solarity-AI/sacred-calendars-in-lean/releases/tag/v0.1.0"/>
+    <content type="html">&lt;p&gt;2 merged pull requests: 2 features, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/sacred-calendars-in-lean/pull/3&quot;&gt;Dates proven to go there and back between 10 calendars, and today in each of them&lt;/a&gt; (#3)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/sacred-calendars-in-lean/pull/2&quot;&gt;60 cited readings, 42 calendar rules and the site&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

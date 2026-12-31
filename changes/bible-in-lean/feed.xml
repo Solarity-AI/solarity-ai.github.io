@@ -2,22 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/bible-in-lean/</id>
   <title>bible-in-lean changes · Solarity AI</title>
-  <updated>2026-12-14T00:00:00.000Z</updated>
+  <updated>2026-12-23T00:03:41.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/bible-in-lean/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/bible-in-lean/"/>
   <entry>
-    <id>https://solarity-ai.github.io/changes/bible-in-lean/#week-w2026-12-14</id>
-    <title>14–20 Dec 2026</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/bible-in-lean/#w2026-12-14"/>
-    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/8&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/7&quot;&gt;Show the issue, user impact, risk and proof on pull requests&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/5&quot;&gt;Add data-pages rule&lt;/a&gt; (#5)&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>https://solarity-ai.github.io/changes/bible-in-lean/#week-w2026-12-07</id>
-    <title>7–13 Dec 2026</title>
-    <updated>2026-12-07T00:00:00.000Z</updated>
-    <link href="https://solarity-ai.github.io/changes/bible-in-lean/#w2026-12-07"/>
-    <content type="html">&lt;p&gt;1 merged pull request: 1 feature, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/2&quot;&gt;Bible in Lean: sabbatical year and Jubilee, proofs and website&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+    <id>https://solarity-ai.github.io/changes/bible-in-lean/#release-v0.1.0</id>
+    <title>v0.1.0 · 2026-12-22</title>
+    <updated>2026-12-23T00:03:41.000Z</updated>
+    <link href="https://github.com/Solarity-AI/bible-in-lean/releases/tag/v0.1.0"/>
+    <content type="html">&lt;p&gt;5 merged pull requests: 4 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/10&quot;&gt;Add a 1-command start and a page of proven claims&lt;/a&gt; (#10)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/8&quot;&gt;Allow forks for pull requests in the license&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/7&quot;&gt;Show the issue, user impact, risk and proof on pull requests&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/5&quot;&gt;Add data-pages rule&lt;/a&gt; (#5)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/bible-in-lean/pull/2&quot;&gt;Bible in Lean: sabbatical year and Jubilee, proofs and website&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

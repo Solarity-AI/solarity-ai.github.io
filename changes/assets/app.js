@@ -59,7 +59,7 @@
     history.replaceState(null, '', (qs ? `?${qs}` : location.pathname) + location.hash);
   }
 
-  /** Filters one timeline entry's PRs in place; returns how many still show. */
+  /** Filters one timeline entry's PRs in place; returns how many still show, or -1 to hide the card. */
   function filterEntry(el, needle) {
     const relHit = needle && el.dataset.title.includes(needle);
     const prs = el.querySelectorAll('li[data-g]');
@@ -84,7 +84,7 @@
     const det = el.querySelector('details');
     if (filtered && !el.dataset.wasOpen) { el.dataset.wasOpen = det.open ? '1' : '0'; det.open = true; }
     if (!filtered && el.dataset.wasOpen) { det.open = el.dataset.wasOpen === '1'; delete el.dataset.wasOpen; }
-    return c.all || (relHit && s.type === 'all' ? 1 : 0) ? c.all : -1;
+    return !filtered || c.all || (relHit && s.type === 'all') ? c.all : -1;
   }
 
   function draw() {
@@ -116,8 +116,8 @@
       more.hidden = left <= 0;
       more.textContent = `Show ${Math.min(left, PAGE)} more (${left} left)`;
     }
-    for (const b of $$('[data-type]')) b.setAttribute('aria-pressed', String(b.dataset.type === s.type));
-    for (const b of $$('[data-vis]')) b.setAttribute('aria-pressed', String(b.dataset.vis === s.vis));
+    for (const b of $$('button[data-type]')) b.setAttribute('aria-pressed', String(b.dataset.type === s.type));
+    for (const b of $$('button[data-vis]')) b.setAttribute('aria-pressed', String(b.dataset.vis === s.vis));
     const filtered = s.q || s.type !== 'all' || s.vis !== 'all';
     for (const b of $$('.list-head [data-clear]')) b.hidden = !filtered;
     write();
@@ -127,7 +127,8 @@
   if (q) q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { s.q = q.value; s.show = PAGE; draw(); }, 120); });
   if (sortEl) sortEl.addEventListener('change', () => { s.sort = sortEl.value; draw(); });
   root.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-type],[data-vis],[data-more],[data-clear]');
+    // Buttons only: a repository row carries data-vis too, as the value the filter reads.
+    const b = e.target.closest('button[data-type],button[data-vis],button[data-more],button[data-clear]');
     if (!b || !root.contains(b)) return;
     if (b.dataset.type) { s.type = b.dataset.type; s.show = PAGE; }
     else if (b.dataset.vis) { s.vis = b.dataset.vis; s.show = PAGE; }
@@ -140,13 +141,16 @@
   function reveal() {
     const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (!target || !items.includes(target)) return;
+    if (target.hidden) {
+      s.q = ''; s.type = 'all'; if (q) q.value = '';
+      draw();
+      const idx = [...list.children].indexOf(target);
+      if (idx >= s.show) { s.show = Math.ceil((idx + 1) / PAGE) * PAGE; draw(); }
+      target.querySelector('details')?.setAttribute('open', '');
+      target.scrollIntoView();
+      return;
+    }
     target.querySelector('details')?.setAttribute('open', '');
-    if (!target.hidden) return;
-    s.q = ''; s.type = 'all'; if (q) q.value = '';
-    draw();
-    const idx = [...list.children].indexOf(target);
-    if (idx >= s.show) { s.show = Math.ceil((idx + 1) / PAGE) * PAGE; draw(); }
-    target.scrollIntoView();
   }
   window.addEventListener('hashchange', reveal);
 

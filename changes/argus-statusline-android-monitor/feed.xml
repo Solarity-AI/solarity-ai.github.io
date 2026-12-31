@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/</id>
   <title>argus-statusline-android-monitor changes · Solarity AI</title>
-  <updated>2026-12-17T02:04:58.000Z</updated>
+  <updated>2026-12-26T16:53:06.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.3</id>
+    <title>v1.2.3 · 2026-12-26</title>
+    <updated>2026-12-26T16:53:06.000Z</updated>
+    <link href="https://github.com/Solarity-AI/argus-statusline-android-monitor/releases/tag/v1.2.3"/>
+    <content type="html">&lt;p&gt;12 merged pull requests: 5 features, 7 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/55&quot;&gt;Show the installed version and install time beside the title&lt;/a&gt; (#55)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/53&quot;&gt;Add a live demo, a 1-command start and a proof page&lt;/a&gt; (#53)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/51&quot;&gt;Title releases with the version and date&lt;/a&gt; (#51)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/49&quot;&gt;Keep G above 0% through a short fling in a slow scroll&lt;/a&gt; (#49)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/47&quot;&gt;Show G as 0% within 4 s of a heavy load&amp;#39;s stop&lt;/a&gt; (#47)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/45&quot;&gt;Hold G until the next Adreno window under light, bursty load&lt;/a&gt; (#45)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/43&quot;&gt;Keep G on the last Adreno window when a read clears it&lt;/a&gt; (#43)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/40&quot;&gt;Show G as -- instead of 0% while kgsl has not reported a window&lt;/a&gt; (#40)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/39&quot;&gt;Agent guide, CLAUDE.md import and safe agent permissions&lt;/a&gt; (#39)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/37&quot;&gt;10 quick wins in helper scripts, CI checks and silent failures&lt;/a&gt; (#37)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/13&quot;&gt;Nightly ships once per Dallas day with a rising versionCode; History search and labels (#10, #11, #12)&lt;/a&gt; (#13)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/9&quot;&gt;Nightly release at 00:00 Dallas when main changed&lt;/a&gt; (#9)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.2</id>
+    <title>v1.2.2 · 2026-12-19</title>
+    <updated>2026-12-20T03:13:14.000Z</updated>
+    <link href="https://github.com/Solarity-AI/argus-statusline-android-monitor/releases/tag/v1.2.2"/>
+    <content type="html">&lt;p&gt;1 merged pull request: 0 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/6&quot;&gt;Read CPU from idle time when /proc/stat is blocked&lt;/a&gt; (#6)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.1</id>
     <title>StatusLine 1.2.1</title>
@@ -18,6 +32,6 @@
     <title>StatusLine 1.2.0</title>
     <updated>2026-12-15T22:09:05.000Z</updated>
     <link href="https://github.com/Solarity-AI/argus-statusline-android-monitor/releases/tag/v1.2.0"/>
-    <content type="html">&lt;p&gt;4 merged pull requests: 3 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/8&quot;&gt;Network speed, alerts, History and export (1.1.0)&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/6&quot;&gt;Prepare StatusLine for public release&lt;/a&gt; (#6)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/4&quot;&gt;Show real CPU and GPU and keep C, G and R right of the camera (1.0.1)&lt;/a&gt; (#4)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/2&quot;&gt;Build StatusLine with safe status bar placement and on-device checks&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+    <content type="html">&lt;p&gt;3 merged pull requests: 2 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/8&quot;&gt;Network speed, alerts, History and export (1.1.0)&lt;/a&gt; (#8)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/4&quot;&gt;Show real CPU and GPU and keep C, G and R right of the camera (1.0.1)&lt;/a&gt; (#4)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/2&quot;&gt;Build StatusLine with safe status bar placement and on-device checks&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

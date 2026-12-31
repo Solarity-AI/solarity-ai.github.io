@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solarity-ai.github.io/changes/gospels-in-lean/</id>
+  <title>gospels-in-lean changes · Solarity AI</title>
+  <updated>2026-12-23T03:55:31.000Z</updated>
+  <author><name>Solarity AI</name></author>
+  <link rel="self" href="https://solarity-ai.github.io/changes/gospels-in-lean/feed.xml"/>
+  <link rel="alternate" href="https://solarity-ai.github.io/changes/gospels-in-lean/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/gospels-in-lean/#week-w2026-12-21</id>
+    <title>21–27 Dec 2026</title>
+    <updated>2026-12-23T03:55:31.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/gospels-in-lean/#w2026-12-21"/>
+    <content type="html">&lt;p&gt;5 merged pull requests: 4 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/gospels-in-lean/pull/9&quot;&gt;Each claim says what Lean proves, and 3 groups of 14 have a full proof&lt;/a&gt; (#9)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/gospels-in-lean/pull/7&quot;&gt;Name the live demo on the 1st line and the state of each claim&lt;/a&gt; (#7)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/gospels-in-lean/pull/5&quot;&gt;Shared files as in the template&lt;/a&gt; (#5)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/gospels-in-lean/pull/3&quot;&gt;Easter, the tables of Eusebius and 3 times 14 proven (part 2)&lt;/a&gt; (#3)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/gospels-in-lean/pull/2&quot;&gt;42 cited readings, the 3 texts and the site&lt;/a&gt; (#2)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

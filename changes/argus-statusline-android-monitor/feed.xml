@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/</id>
   <title>argus-statusline-android-monitor changes · Solarity AI</title>
-  <updated>2026-12-26T16:53:06.000Z</updated>
+  <updated>2026-12-31T18:31:10.000Z</updated>
   <author><name>Solarity AI</name></author>
   <link rel="self" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/feed.xml"/>
   <link rel="alternate" href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/"/>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#unreleased-unreleased</id>
+    <title>Not released yet</title>
+    <updated>2026-12-31T18:31:10.000Z</updated>
+    <link href="https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#unreleased"/>
+    <content type="html">&lt;p&gt;1 merged pull request: 1 feature, 0 fixes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/59&quot;&gt;The keeper logs each report it asks for&lt;/a&gt; (#59)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.4</id>
+    <title>v1.2.4 · 2026-12-31</title>
+    <updated>2026-12-31T18:01:47.000Z</updated>
+    <link href="https://github.com/Solarity-AI/argus-statusline-android-monitor/releases/tag/v1.2.4"/>
+    <content type="html">&lt;p&gt;1 merged pull request: 0 features, 1 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Solarity-AI/argus-statusline-android-monitor/pull/57&quot;&gt;A phone keeps reporting to the dashboard after a restart&lt;/a&gt; (#57)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://solarity-ai.github.io/changes/argus-statusline-android-monitor/#release-v1.2.3</id>
     <title>v1.2.3 · 2026-12-26</title>

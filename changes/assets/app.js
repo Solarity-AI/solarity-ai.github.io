@@ -9,6 +9,7 @@
   const $$ = (s) => [...root.querySelectorAll(s)];
   const nf = new Intl.NumberFormat('en-GB');
   const PAGE = Number(root.dataset.pageSize) || 10;
+  // The build picks the word that fits the total: "1 of 1 change", "1 of 3 changes".
   const noun = root.dataset.noun;
   const list = $('[data-list]');
   const items = [...list.children].filter((el) => el.matches('.row, .entry'));
@@ -109,7 +110,7 @@
     if (order.some((el, i) => list.children[i] !== el)) for (const el of order) list.appendChild(el);
     for (const el of items) el.hidden = !shown.has(el);
     const total = Number(root.dataset.total) || 0;
-    if (count) count.textContent = page === 'index' ? `${matched.length} of ${total} repos` : `${nf.format(changes)} of ${nf.format(total)} ${noun}`;
+    if (count) count.textContent = page === 'index' ? `${matched.length} of ${total} ${noun}` : `${nf.format(changes)} of ${nf.format(total)} ${noun}`;
     if (empty) empty.hidden = matched.length > 0 || items.length === 0;
     if (more) {
       const left = matched.length - shown.size;
